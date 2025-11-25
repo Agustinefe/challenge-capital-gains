@@ -1,0 +1,20 @@
+{
+  "compilerOptions": {
+    "target": "ES2023",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "types": ["node"],
+    "outDir": "dist",
+
+    // Buenas prácticas
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "sourceMap": true,
+    "declaration": true,
+
+    // Puedes dejar estas si querés
+    "noUncheckedIndexedAccess": true,
+    "isolatedModules": true
+
+  }
+}

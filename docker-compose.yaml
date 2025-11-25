@@ -1,0 +1,12 @@
+version: '3'
+
+services:
+  app:
+    container_name: capital-gains
+    command: >
+      sh -c "node dist/src/index.js"
+    build:
+      context: .
+      dockerfile: Dockerfile
+    stdin_open: true
+    tty: true
